@@ -138,6 +138,44 @@ Industrial Fastener Vision System 是一个基于 C#、WinForms 和 OpenCvSharp 
 
 目前已完成通信模块的基础开发与模拟测试，尚未进行真实 PLC 及生产线联调。
 
+## 项目运行截图
+
+### 1. 系统主界面
+
+展示系统整体布局，包括检测结果、检测操作、历史记录及运行状态等。
+
+![系统主界面](docs/images/main-interface.png)
+
+### 2. 工件检测效果
+
+展示正常工件检测及几何缺陷检测效果。
+
+| 正常工件检测 | 过度耦合检测 |
+|:---:|:---:|
+| ![正常工件检测](docs/images/normal-inspection.png) | ![过度耦合检测](docs/images/over-coupling.png) |
+
+| 缺少螺栓头检测 |
+|:---:|
+| ![缺少螺栓头检测](docs/images/lacking-head.png) |
+
+### 3. 表面缺陷检测效果
+
+展示系统对螺栓头部及螺杆表面异常的检测能力。
+
+| 头部划痕检测 | 螺杆脏污检测 |
+|:---:|:---:|
+| ![头部划痕检测](docs/images/head-scratch.png) | ![螺杆脏污检测](docs/images/shaft-contamination.png) |
+
+| 头部脏污检测 |
+|:---:|
+| ![头部脏污检测](docs/images/head-contamination.png) |
+
+### 4. 高级调试界面
+
+展示图像预处理、轮廓分析、宽度统计及螺杆轮廓波形等调试信息。
+
+![高级调试界面](docs/images/advanced-debug.png)
+
 ## 系统检测流程
 
 ```mermaid
