@@ -1,0 +1,30 @@
+
+# Visual Studio 用户配置
+.vs/
+*.user
+*.suo
+
+# .NET 编译输出
+**/bin/
+**/obj/
+
+# 测试与构建缓存
+TestResults/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+
+# 日志文件
+*.log
+
+# 系统临时文件
+Thumbs.db
+.DS_Store
+
+# 暂时忽略整个数据集
+**/Datasets/
+
+# SQLite 数据库文件
+**/Data/*.db
+**/Data/*.db-shm
+**/Data/*.db-wal
